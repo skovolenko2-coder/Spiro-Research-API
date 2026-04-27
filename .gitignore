@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+medical_reports/
+uploads/
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+.idea/
+.vscode/
